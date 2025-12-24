@@ -1,0 +1,3 @@
+Welcome to the sales-intelligence-customer-analytics wiki! 
+
+https://pear-gecko-2a1.notion.site/Sales-Intelligence-customer-analytics-By-Swati-Lalwani-2c7f186978d180619083d1a069b8e3b1?source=copy_link
